@@ -66,6 +66,16 @@
   th { width: 5.5em; color: var(--sub); font-weight: normal; }
   th.nowrap { white-space: nowrap; }
   td ul { margin: 0; }
+  /* 目次(2026-11-29)。見出しへのリンクを、枠の中にまとめて並べる */
+  .toc { border: 1px solid var(--line); border-radius: 10px; padding: 12px 16px; margin: 24px 0 8px; font-size: 0.95rem; line-height: 1.7; }
+  .toc-title { font-weight: bold; margin: 0 0 4px; }
+  .toc ul { margin: 0; }
+  .toc > ul { padding-left: 1.1em; }
+  .toc ul ul { padding-left: 1.2em; color: var(--sub); }
+  .toc a { text-decoration: none; }
+  .toc a:hover { text-decoration: underline; }
+  /* 目次から飛んだとき、見出しが画面のいちばん上に詰まりすぎないように */
+  h2, h3 { scroll-margin-top: 16px; }
 </style>
 </head>
 <body>
@@ -79,15 +89,47 @@
 
 <p>このページは、iPhone・Apple Watch 用アプリ「手裏剣ウォッチ」(以下「本アプリ」)のサポート情報とプライバシーポリシーを掲載しています。</p>
 
+<!-- 目次(2026-11-29)。内容が増えたので、見たい所へすぐ移れるようにする -->
+<nav class="toc" aria-label="目次">
+<p class="toc-title">目次</p>
+<ul>
+  <li><a href="#support">サポート</a>
+    <ul>
+      <li><a href="#requirements">遊ぶために必要なもの</a></li>
+      <li><a href="#how-to-play">遊び方</a></li>
+      <li><a href="#aiming">狙い方のコツ</a></li>
+      <li><a href="#modes">モード</a></li>
+      <li><a href="#faq">よくある質問</a></li>
+      <li><a href="#contact">お問い合わせ</a></li>
+    </ul>
+  </li>
+  <li><a href="#privacy">プライバシーポリシー</a>
+    <ul>
+      <li><a href="#collect">開発者が収集する情報</a></li>
+      <li><a href="#motion">Apple Watch のモーションセンサー</a></li>
+      <li><a href="#ads">広告について</a></li>
+      <li><a href="#tracking">トラッキングについて</a></li>
+      <li><a href="#storage">端末内に保存する情報</a></li>
+      <li><a href="#apple-stats">Apple が提供する統計情報</a></li>
+      <li><a href="#children">お子様のプライバシー</a></li>
+      <li><a href="#inquiry">お問い合わせのメールに記載された情報</a></li>
+      <li><a href="#changes">ポリシーの変更</a></li>
+      <li><a href="#privacy-contact">お問い合わせ先</a></li>
+    </ul>
+  </li>
+  <li lang="en"><a href="#english">English: Support &amp; Privacy Policy</a></li>
+</ul>
+</nav>
+
 <h2 id="support">サポート</h2>
 
-<h3>遊ぶために必要なもの</h3>
+<h3 id="requirements">遊ぶために必要なもの</h3>
 <ul>
   <li>iOS 17 以降の iPhone と、その iPhone とペアリングした watchOS 10 以降の Apple Watch</li>
   <li>iPhone と Apple Watch の両方で本アプリを開いてください。Apple Watch 用のアプリは iPhone の「Watch」アプリからインストールできます。</li>
 </ul>
 
-<h3>遊び方</h3>
+<h3 id="how-to-play">遊び方</h3>
 <ul>
   <li>的が見えるように、iPhone を約 1m 離れた所に置きます(おすすめの距離です)。</li>
   <li>Apple Watch のタイトル画面で「モード選択」を押し、遊ぶモードを選びます。</li>
@@ -99,7 +141,7 @@
 </ul>
 <p>アプリの中でも、iPhone のタイトル画面の右上にある「?」から遊び方を見られます。</p>
 
-<h3>狙い方のコツ</h3>
+<h3 id="aiming">狙い方のコツ</h3>
 <ul>
   <li>「はじめる」は、iPhone の的にまっすぐ腕を向けてから押してください。押したときの向きが的の真ん中になります。</li>
   <li>左右に狙うときは、腕を大きく振らず、向きを少しだけ変えてください。少し向きを変えるだけで、狙いは大きく動きます。</li>
@@ -109,13 +151,13 @@
   <li>左右の狙いは、遊んでいるうちに少しずつずれることがあります。ずれたら、Apple Watch の左上の照準のマークで構え直してください。</li>
 </ul>
 
-<h3>モード</h3>
+<h3 id="modes">モード</h3>
 <ul>
   <li><strong>スコアアタック</strong>: 5投の合計点で最高記録の更新をめざします。</li>
   <li><strong>タイムアタック</strong>: 60秒間でランダムに出現する的を狙ってできるだけ多く当てます。的の点数は中心から 3点、2点、1点です。</li>
 </ul>
 
-<h3>よくある質問</h3>
+<h3 id="faq">よくある質問</h3>
 <p><strong>Apple Watch だけ、または iPhone だけで遊べますか?</strong><br>
 遊べません。本アプリは、Apple Watch で投げた手裏剣が iPhone の画面の的に刺さるゲームです。両方のアプリを開いてプレイしてください。</p>
 <p><strong>狙った所に当たりません。照準の動きがおかしいです。</strong><br>
@@ -139,7 +181,7 @@ iPhone も Apple Watch も操作していないときは、iPhone 本体の「�
 <p><strong>広告について知りたいです。</strong><br>
 本アプリは無料でお楽しみいただけるように、iPhone の画面下部に広告を表示しています。各モードのプレイ中は表示しません。広告に関する情報の取り扱いは、下の「プライバシーポリシー」をご覧ください。</p>
 
-<h3>お問い合わせ</h3>
+<h3 id="contact">お問い合わせ</h3>
 <p>不具合のご報告・ご質問・ご要望は、下記のメールアドレスまでお送りください。</p>
 <p><a href="mailto:maruca12530@gmail.com">maruca12530@gmail.com</a></p>
 <p class="note">不具合のご報告の際は、次のことをお知らせいただけると助かります。返信までお時間をいただく場合があります。</p>
@@ -153,7 +195,7 @@ iPhone も Apple Watch も操作していないときは、iPhone 本体の「�
 
 <p>本アプリにおける利用者の情報の取り扱いについて説明します。</p>
 
-<h3>開発者が収集する情報</h3>
+<h3 id="collect">開発者が収集する情報</h3>
 <p>開発者は本アプリを通じて利用者の個人情報を収集しません。</p>
 <ul>
   <li>氏名・メールアドレス・連絡先・写真・健康データなどの情報にはアクセスしません。</li>
@@ -161,7 +203,7 @@ iPhone も Apple Watch も操作していないときは、iPhone 本体の「�
 </ul>
 <p>ただし、広告を表示するために下の「広告について」のとおり、広告を配信する事業者に情報が送信されます。お問い合わせのメールに記載された情報については、下の「お問い合わせのメールに記載された情報」をご覧ください。</p>
 
-<h3>Apple Watch のモーションセンサー</h3>
+<h3 id="motion">Apple Watch のモーションセンサー</h3>
 <p>手裏剣を投げる動きと狙う向きを知るために、Apple Watch のモーションセンサー(腕の向きや動き)を使います。この情報はゲームを動かすために Apple Watch と iPhone の間でやりとりするだけです。保存したり、開発者や第三者に送信したりすることはありません。</p>
 
 <h3 id="ads">広告について(外部への情報の送信)</h3>
@@ -187,7 +229,7 @@ iPhone も Apple Watch も操作していないときは、iPhone 本体の「�
 </table>
 <p>Google による情報の利用については、Google のページ「<a href="https://policies.google.com/technologies/partner-sites?hl=ja">Google のサービスを使用するサイトやアプリから収集した情報の Google による使用</a>」をご覧ください。利用者の興味に合わせた広告(パーソナライズド広告)は、<a href="https://adssettings.google.com/">Google の広告設定</a>からオフにできます。</p>
 
-<h3>トラッキングについて</h3>
+<h3 id="tracking">トラッキングについて</h3>
 <p>本アプリを初めて起動したときに、トラッキングを許可するかどうかの確認が表示されます。利用者の興味に合った広告を表示するために、広告識別子を使ってよいかを確認するものです。</p>
 <ul>
   <li>許可しなかった場合、本アプリは広告識別子を取得できないため、Google にも送信されません。広告は引き続き表示されます。</li>
@@ -195,7 +237,7 @@ iPhone も Apple Watch も操作していないときは、iPhone 本体の「�
   <li>あとから変更するときは、iPhone の「設定」→「プライバシーとセキュリティ」→「トラッキング」で切り替えられます。</li>
 </ul>
 
-<h3>端末内に保存する情報</h3>
+<h3 id="storage">端末内に保存する情報</h3>
 <p>次の情報を、それぞれの端末の中に保存します。</p>
 <table>
   <tr><th>iPhone</th><td>
@@ -214,10 +256,10 @@ iPhone も Apple Watch も操作していないときは、iPhone 本体の「�
 </table>
 <p>これらの情報が開発者や第三者に送信されることはありません。本アプリを削除すると、一緒に削除されます。</p>
 
-<h3>Apple が提供する統計情報</h3>
+<h3 id="apple-stats">Apple が提供する統計情報</h3>
 <p>利用者が端末の設定で「App デベロッパと共有」を有効にしている場合、Apple が収集した匿名の統計情報(ダウンロード数・利用状況・クラッシュ情報など)を開発者が App Store Connect で確認することがあります。この情報から個人を特定することはできません。この共有は端末の設定からいつでも無効にできます。</p>
 
-<h3>お子様のプライバシー</h3>
+<h3 id="children">お子様のプライバシー</h3>
 <p>本アプリは、お子様を含む幅広い年齢の方に楽しんでいただけるように作っています。開発者は、年齢にかかわらず、本アプリを通じて利用者の個人情報を収集しません。広告の表示のために Google に送信される情報は、上の「広告について」のとおりです。広告は、全年齢向けの内容のものだけを表示するように設定しています。お子様が本アプリを使う場合は、保護者の方もこのポリシーをご確認ください。</p>
 
 <h3 id="inquiry">お問い合わせのメールに記載された情報</h3>
@@ -228,10 +270,10 @@ iPhone も Apple Watch も操作していないときは、iPhone 本体の「�
 </ul>
 <p>また、法令に基づく場合を除き、これらの情報を第三者に提供することはありません。</p>
 
-<h3>ポリシーの変更</h3>
+<h3 id="changes">ポリシーの変更</h3>
 <p>本アプリの機能追加などで情報の取り扱いが変わる場合は、このページの内容を更新します。</p>
 
-<h3>お問い合わせ先</h3>
+<h3 id="privacy-contact">お問い合わせ先</h3>
 <p>このポリシーに関するお問い合わせは、<a href="mailto:maruca12530@gmail.com">maruca12530@gmail.com</a> までお送りください。</p>
 
 <p class="note date">制定日: 2026年11月26日</p>
@@ -240,13 +282,30 @@ iPhone も Apple Watch も操作していないときは、iPhone 本体の「�
 <section lang="en">
 <h2 id="english">Support (English)</h2>
 
-<h3>What You Need</h3>
+<nav class="toc" aria-label="Contents">
+<p class="toc-title">Contents</p>
+<ul>
+  <li><a href="#english">Support</a>
+    <ul>
+      <li><a href="#en-requirements">What You Need</a></li>
+      <li><a href="#en-how-to-play">How to Play</a></li>
+      <li><a href="#en-aiming">Aiming Tips</a></li>
+      <li><a href="#en-modes">Modes</a></li>
+      <li><a href="#en-faq">FAQ</a></li>
+      <li><a href="#en-contact">Contact</a></li>
+    </ul>
+  </li>
+  <li><a href="#privacy-en">Privacy Policy (English summary)</a></li>
+</ul>
+</nav>
+
+<h3 id="en-requirements">What You Need</h3>
 <ul>
   <li>An iPhone with iOS 17 or later, and an Apple Watch with watchOS 10 or later paired with that iPhone.</li>
   <li>Open the app on both your iPhone and your Apple Watch. You can install the Apple Watch app from the Watch app on your iPhone.</li>
 </ul>
 
-<h3>How to Play</h3>
+<h3 id="en-how-to-play">How to Play</h3>
 <ul>
   <li>Place your iPhone about 1 m (3 ft) away, where you can see the target. This is the recommended distance.</li>
   <li>On your Apple Watch, tap 「モード選択」 (Mode Select) on the title screen and choose a mode.</li>
@@ -258,7 +317,7 @@ iPhone も Apple Watch も操作していないときは、iPhone 本体の「�
 </ul>
 <p>You can also see how to play in the app by tapping "?" at the top right of the title screen on your iPhone.</p>
 
-<h3>Aiming Tips</h3>
+<h3 id="en-aiming">Aiming Tips</h3>
 <ul>
   <li>Point your arm straight at the target on your iPhone before you tap 「はじめる」 (Start). That direction becomes the center of the target.</li>
   <li>To aim left or right, don't swing your arm widely. Just turn it slightly. A small turn moves your aim a lot.</li>
@@ -268,13 +327,13 @@ iPhone も Apple Watch も操作していないときは、iPhone 本体の「�
   <li>Your left-right aim may drift little by little while you play. If it does, tap the crosshair icon at the top left of your Apple Watch to reset your aim.</li>
 </ul>
 
-<h3>Modes</h3>
+<h3 id="en-modes">Modes</h3>
 <ul>
   <li><strong>Score Attack</strong>: Try to beat your best score with the total of 5 throws.</li>
   <li><strong>Time Attack</strong>: In 60 seconds, hit as many targets as you can as they appear at random. Targets are worth 3, 2, and 1 points from the center.</li>
 </ul>
 
-<h3>FAQ</h3>
+<h3 id="en-faq">FAQ</h3>
 <p><strong>Can I play with only an Apple Watch or only an iPhone?</strong><br>
 No. You throw shurikens with your Apple Watch, and they hit the target on your iPhone screen. Please open the app on both devices to play.</p>
 <p><strong>My throws don't hit where I aim, or the crosshair moves oddly.</strong><br>
@@ -296,7 +355,7 @@ Tap the gear at the top right of the title screen on your iPhone. You can turn s
 <p><strong>Why are there ads?</strong><br>
 Ads at the bottom of the iPhone screen keep the app free. They are not shown while you are playing a mode.</p>
 
-<h3>Contact</h3>
+<h3 id="en-contact">Contact</h3>
 <p>For bug reports, questions, or requests, please email <a href="mailto:maruca12530@gmail.com">maruca12530@gmail.com</a>.</p>
 <p class="note">When reporting a bug, it helps to include your iPhone and Apple Watch models, your iOS and watchOS versions, and what happened. Replies may take some time.</p>
 
