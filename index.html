@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>手裏剣ウォッチ サポート・プライバシーポリシー</title>
+<!--
+  手裏剣ウォッチのサポート兼プライバシーポリシーのページ(2026-11-26 作成)。
+  TimingStop のページ(TimingStop/site/index.html)と同じ作りにしている。違いは、広告(Google AdMob)と
+  トラッキングの許可のことを書いている点、アクセントの色を的の赤にしている点。
+  公開先は GitHub Pages(アプリごとに別のページ)。内容を変えたら、このファイルをアップロードし直す。
+-->
+<style>
+  /* 色はライト/ダークの両方に対応させる */
+  :root {
+    --bg: #ffffff;
+    --text: #1d1d1f;
+    --sub: #6e6e73;
+    --line: #d2d2d7;
+    --accent: #c62828;   /* 的の中心の赤 */
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #000000;
+      --text: #f5f5f7;
+      --sub: #a1a1a6;
+      --line: #3a3a3c;
+      --accent: #ff6b5e;
+    }
+  }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic", sans-serif;
+    line-height: 1.8;
+  }
+  main {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 40px 16px 64px;
+  }
+  h1 { font-size: 1.7rem; margin: 0 0 4px; }
+  h2 {
+    font-size: 1.25rem;
+    margin: 48px 0 12px;
+    padding-bottom: 6px;
+    border-bottom: 2px solid var(--accent);
+  }
+  h3 { font-size: 1rem; margin: 28px 0 4px; }
+  p, ul { margin: 8px 0; }
+  ul { padding-left: 1.3em; }
+  a { color: var(--accent); }
+  .lead { color: var(--sub); margin-top: 0; }
+  .note { color: var(--sub); font-size: 0.9rem; }
+  hr { border: none; border-top: 1px solid var(--line); margin: 56px 0 24px; }
+  /* プライバシーポリシーの制定日(右寄せ) */
+  .date { text-align: right; margin-top: 16px; }
+  /* ページ下部のアプリ名とコピーライト(行間を詰める) */
+  footer p { margin: 0; }
+  /* ページ上部の「英語版へ」のリンク(右寄せ。見た目はふつうの文字リンク) */
+  .lang-link { text-align: right; margin: 0 0 16px; font-size: 0.9rem; }
+  /* 送信する情報の表(広告) */
+  table { width: 100%; border-collapse: collapse; margin: 8px 0; font-size: 0.95rem; }
+  th, td { text-align: left; vertical-align: top; padding: 6px 8px; border-bottom: 1px solid var(--line); }
+  th { width: 5.5em; color: var(--sub); font-weight: normal; }
+  th.nowrap { white-space: nowrap; }
+  td ul { margin: 0; }
+</style>
+</head>
+<body>
+<main>
+
+<!-- 英語圏の人がすぐ英語の説明へ移れるように、ページ下部の英語版へ飛ぶリンクを置く -->
+<p class="lang-link" lang="en"><a href="#english">English: Support &amp; Privacy Policy ↓</a></p>
+
+<h1>手裏剣ウォッチ</h1>
+<p class="lead">Apple Watch の画面上の手裏剣を投げて、iPhone に表示された的を狙うゲーム</p>
+
+<p>このページは、iPhone・Apple Watch 用アプリ「手裏剣ウォッチ」(以下「本アプリ」)のサポート情報とプライバシーポリシーを掲載しています。</p>
+
+<h2 id="support">サポート</h2>
+
+<h3>遊ぶために必要なもの</h3>
+<ul>
+  <li>iOS 17 以降の iPhone と、その iPhone とペアリングした watchOS 10 以降の Apple Watch</li>
+  <li>iPhone と Apple Watch の両方で本アプリを開いてください。Apple Watch 用のアプリは iPhone の「Watch」アプリからインストールできます。</li>
+</ul>
+
+<h3>遊び方</h3>
+<ul>
+  <li>的が見えるように、iPhone を約 1m 離れた所に置きます(おすすめの距離です)。</li>
+  <li>Apple Watch のタイトル画面で「モード選択」を押し、遊ぶモードを選びます。</li>
+  <li>スタート画面で iPhone の的に向かって構え、「はじめる」を押します。このときの構えが的の真ん中になります。</li>
+  <li>腕を左右に向けると左右に、手首をひねると上下に狙いが動きます。</li>
+  <li>Apple Watch の画面を上に素早くスワイプすると、手裏剣を投げます。</li>
+</ul>
+
+<h3>モード</h3>
+<ul>
+  <li><strong>スコアアタック</strong>: 5投の合計点で最高記録の更新をめざします。</li>
+  <li><strong>タイムアタック</strong>: 60秒間でランダムに出現する的を狙ってできるだけ多く当てます。的の点数は中心から 3点、2点、1点です。</li>
+</ul>
+
+<h3>よくある質問</h3>
+<p><strong>Apple Watch だけ、または iPhone だけで遊べますか?</strong><br>
+遊べません。本アプリは、Apple Watch で投げた手裏剣が iPhone の画面の的に刺さるゲームです。両方のアプリを開いてプレイしてください。</p>
+<p><strong>最高記録が消えました。</strong><br>
+最高記録は iPhone 本体の中にだけ保存されています。iPhone のアプリを削除するとデータも一緒に削除され、元に戻すことはできません。</p>
+<p><strong>効果音や振動を止めたいです。</strong><br>
+iPhone のタイトル画面の右上にある歯車から設定画面を開いてください。iPhone と Apple Watch それぞれの効果音と振動をオン・オフできます。</p>
+<p><strong>遊んでいる途中で iPhone の画面が暗くなります。</strong><br>
+iPhone も Apple Watch も操作していないときは、iPhone 本体の「自動ロック」の設定どおりにスリープします。設定画面で「スリープしない」をオンにすると、本アプリを開いている間はスリープしなくなります。</p>
+<p><strong>広告について知りたいです。</strong><br>
+本アプリは無料でお楽しみいただけるように、iPhone の画面下部に広告を表示しています。各モードのプレイ中は表示しません。広告に関する情報の取り扱いは、下の「プライバシーポリシー」をご覧ください。</p>
+
+<h3>お問い合わせ</h3>
+<p>不具合のご報告・ご質問・ご要望は、下記のメールアドレスまでお送りください。</p>
+<p><a href="mailto:maruca12530@gmail.com">maruca12530@gmail.com</a></p>
+<p class="note">不具合のご報告の際は、次のことをお知らせいただけると助かります。返信までお時間をいただく場合があります。</p>
+<ul class="note">
+  <li>iPhone と Apple Watch の機種</li>
+  <li>iOS と watchOS のバージョン</li>
+  <li>起きた現象</li>
+</ul>
+
+<h2 id="privacy">プライバシーポリシー</h2>
+
+<p>本アプリにおける利用者の情報の取り扱いについて説明します。</p>
+
+<h3>開発者が収集する情報</h3>
+<p>開発者は本アプリを通じて利用者の個人情報を収集しません。</p>
+<ul>
+  <li>氏名・メールアドレス・連絡先・写真・健康データなどの情報にはアクセスしません。</li>
+  <li>本アプリから開発者にデータが送られることはありません。</li>
+</ul>
+<p>ただし広告を表示するために、下の「広告について」のとおり、広告を配信する事業者に情報が送信されます。お問い合わせのメールでいただいた情報については、下の「お問い合わせでいただいた情報」をご覧ください。</p>
+
+<h3>Apple Watch のモーションセンサー</h3>
+<p>手裏剣を投げる動きと狙う向きを知るために、Apple Watch のモーションセンサー(腕の向きや動き)を使います。この情報はゲームを動かすために Apple Watch と iPhone の間でやりとりするだけです。保存したり、開発者や第三者に送信したりすることはありません。</p>
+
+<h3 id="ads">広告について(外部への情報の送信)</h3>
+<p>本アプリは、iPhone の画面に広告を表示するために Google LLC の広告サービス「Google AdMob」を利用しています。本アプリに組み込まれた Google の広告用ソフトウェア(Google Mobile Ads SDK)により、次の情報が Google に送信されます。</p>
+<table>
+  <tr><th>送信先</th><td>Google LLC(Google AdMob)</td></tr>
+  <tr><th>送信される情報</th><td>
+    <ul>
+      <li>広告識別子(端末ごとに異なる英数字の文字列で、広告のためだけに使われる識別子)。下の「トラッキングについて」で許可された場合だけ送信されます</li>
+      <li>アプリごと、または開発者ごとに決まる端末の識別子</li>
+      <li>IP アドレスから推定されるおおよその位置</li>
+      <li>広告の表示やタップなど、広告とのやりとりの情報</li>
+      <li>アプリの動作の情報(起動にかかる時間など)とクラッシュの記録</li>
+    </ul>
+  </td></tr>
+  <tr><th>利用の目的</th><td>
+    <ul>
+      <li>広告の配信</li>
+      <li>広告の効果の測定と分析</li>
+      <li>Google の広告サービスの改善</li>
+    </ul>
+  </td></tr>
+</table>
+<p>Google による情報の利用については、Google のページ「<a href="https://policies.google.com/technologies/partner-sites?hl=ja">Google のサービスを使用するサイトやアプリから収集した情報の Google による使用</a>」をご覧ください。利用者の興味に合わせた広告(パーソナライズド広告)は、<a href="https://adssettings.google.com/">Google の広告設定</a>からオフにできます。</p>
+
+<h3>トラッキングについて</h3>
+<p>本アプリを初めて起動したときに、トラッキングを許可するかどうかの確認が表示されます。利用者の興味に合った広告を表示するために、広告識別子を使ってよいかを確認するものです。</p>
+<ul>
+  <li>許可しなかった場合、本アプリは広告識別子を取得できないため、Google にも送信されません。広告は引き続き表示されます。</li>
+  <li>許可してもしなくても、本アプリの遊び方は変わりません。</li>
+  <li>あとから変更するときは、iPhone の「設定」→「プライバシーとセキュリティ」→「トラッキング」で切り替えられます。</li>
+</ul>
+
+<h3>端末内に保存する情報</h3>
+<p>次の情報を、それぞれの端末の中に保存します。</p>
+<table>
+  <tr><th>iPhone</th><td>
+    <ul>
+      <li>最高記録</li>
+      <li>設定の内容</li>
+      <li>途中のゲームの状態</li>
+      <li>最後に表示した結果</li>
+    </ul>
+  </td></tr>
+  <tr><th class="nowrap">Apple Watch</th><td>
+    <ul>
+      <li>Apple Watch 用の設定(効果音・振動)</li>
+    </ul>
+  </td></tr>
+</table>
+<p>これらの情報が開発者や第三者に送信されることはありません。本アプリを削除すると、一緒に削除されます。</p>
+
+<h3>Apple が提供する統計情報</h3>
+<p>利用者が端末の設定で「App デベロッパと共有」を有効にしている場合、Apple が収集した匿名の統計情報(ダウンロード数・利用状況・クラッシュ情報など)を開発者が App Store Connect で確認することがあります。この情報から個人を特定することはできません。この共有は端末の設定からいつでも無効にできます。</p>
+
+<h3 id="inquiry">お問い合わせでいただいた情報</h3>
+<p>お問い合わせのメールをいただいた場合、メールアドレス・お名前(書かれている場合)・お問い合わせの内容(添付された画像などを含む)を受け取ります。これらの情報は次のことだけに使います。</p>
+<ul>
+  <li>お問い合わせへの返信</li>
+  <li>不具合の調査と本アプリの改善</li>
+</ul>
+<p>法令に基づく場合を除き、これらの情報を第三者に提供することはありません。</p>
+
+<h3>ポリシーの変更</h3>
+<p>本アプリの機能追加などで情報の取り扱いが変わる場合は、このページの内容を更新します。</p>
+
+<h3>お問い合わせ先</h3>
+<p>このポリシーに関するお問い合わせは、<a href="mailto:maruca12530@gmail.com">maruca12530@gmail.com</a> までお送りください。</p>
+
+<p class="note date">制定日: 2026年11月26日</p>
+
+<!-- 英語の部分(読み上げ機能が英語で読むように lang="en" を付ける) -->
+<section lang="en">
+<h2 id="english">Support (English)</h2>
+
+<h3>What You Need</h3>
+<ul>
+  <li>An iPhone with iOS 17 or later, and an Apple Watch with watchOS 10 or later paired with that iPhone.</li>
+  <li>Open the app on both your iPhone and your Apple Watch. You can install the Apple Watch app from the Watch app on your iPhone.</li>
+</ul>
+
+<h3>How to Play</h3>
+<ul>
+  <li>Place your iPhone about 1 m (3 ft) away, where you can see the target. This is the recommended distance.</li>
+  <li>On your Apple Watch, tap 「モード選択」 (Mode Select) on the title screen and choose a mode.</li>
+  <li>On the start screen, point at the target on your iPhone and tap 「はじめる」 (Start). The way you are pointing becomes the center of the target.</li>
+  <li>Turn your arm left or right to aim left or right. Twist your wrist to aim up or down.</li>
+  <li>Swipe up quickly on your Apple Watch to throw a shuriken.</li>
+</ul>
+
+<h3>Modes</h3>
+<ul>
+  <li><strong>Score Attack</strong>: Try to beat your best score with the total of 5 throws.</li>
+  <li><strong>Time Attack</strong>: In 60 seconds, hit as many targets as you can as they appear at random. Targets are worth 3, 2, and 1 points from the center.</li>
+</ul>
+
+<h3>FAQ</h3>
+<p><strong>Can I play with only an Apple Watch or only an iPhone?</strong><br>
+No. You throw shurikens with your Apple Watch, and they hit the target on your iPhone screen. Please open the app on both devices to play.</p>
+<p><strong>My best scores are gone.</strong><br>
+Best scores are saved only on your iPhone. If you delete the iPhone app, this data is deleted too, and it cannot be restored.</p>
+<p><strong>How do I turn off sounds or haptics?</strong><br>
+Tap the gear at the top right of the title screen on your iPhone. You can turn sounds and haptics on or off for your iPhone and your Apple Watch separately.</p>
+<p><strong>Why are there ads?</strong><br>
+Ads at the bottom of the iPhone screen keep the app free. They are not shown while you are playing a mode.</p>
+
+<h3>Contact</h3>
+<p>For bug reports, questions, or requests, please email <a href="mailto:maruca12530@gmail.com">maruca12530@gmail.com</a>.</p>
+<p class="note">When reporting a bug, it helps to include your iPhone and Apple Watch models, your iOS and watchOS versions, and what happened. Replies may take some time.</p>
+
+<h2 id="privacy-en">Privacy Policy (English summary)</h2>
+<p>The developer does not collect any personal information through this app, and the app sends no data to the developer.</p>
+<p>The app uses the motion sensors of your Apple Watch to detect throws and aiming. This data is exchanged only between your Apple Watch and your iPhone to run the game. It is not stored or sent to the developer or any third party.</p>
+<p>To show ads on the iPhone, the app uses Google AdMob, provided by Google LLC. The Google Mobile Ads SDK sends the following to Google:</p>
+<ul>
+  <li>The advertising identifier (a unique alphanumeric string for each device, used only for advertising), only if you allow tracking</li>
+  <li>Device identifiers tied to the app or the developer</li>
+  <li>Approximate location derived from your IP address</li>
+  <li>Ad interactions, such as views and taps</li>
+  <li>App performance data and crash logs</li>
+</ul>
+<p>This data is used to deliver ads, measure and analyze ad performance, and improve Google's ad services. See <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use our services</a>. You can turn off personalized ads in <a href="https://adssettings.google.com/">Google's ad settings</a>.</p>
+<p>When you first open the app, iOS asks whether to allow tracking. If you do not allow it, the app cannot access the advertising identifier, so it is not sent to Google. Ads are still shown. You can change this anytime in Settings &gt; Privacy &amp; Security &gt; Tracking.</p>
+<p>Your best scores, settings, game in progress, and last result are stored on your iPhone. Apple Watch sound and haptics settings are stored on your Apple Watch. This data is not sent to the developer or any third party, and it is deleted when you uninstall the app.</p>
+<p>If you have enabled sharing with app developers in your device settings, Apple may provide the developer with anonymous, aggregated statistics. This data cannot be used to identify you.</p>
+<p>If you email us, we receive your email address, your name (if included), and your message, including any attachments. We use this information only to reply to you and to investigate bugs and improve the app. We do not share it with third parties unless required by law.</p>
+<p>Contact: <a href="mailto:maruca12530@gmail.com">maruca12530@gmail.com</a></p>
+
+<p class="note date">Effective date: November 26, 2026</p>
+</section>
+
+<hr>
+<!-- ページ下部: アプリ名とコピーライト表示 -->
+<footer>
+<p class="note">手裏剣ウォッチ</p>
+<p class="note copyright">© 2026 Nobuharu Iwatsuka</p>
+</footer>
+
+</main>
+</body>
+</html>
